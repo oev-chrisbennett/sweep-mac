@@ -9,7 +9,7 @@ uvx --from mac-sweep sweep            # scan: what's reclaimable
 uvx --from mac-sweep sweep clean      # pick interactively
 ```
 
-(Until it's published, run from a checkout: `uv run sweep`.)
+Or install it: `uv tool install mac-sweep` / `pipx install mac-sweep`, then run `sweep`.
 
 ## Usage
 

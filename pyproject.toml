@@ -3,6 +3,10 @@ name = "mac-sweep"
 version = "0.1.0"
 description = "Reclaim disk space on macOS: package caches, Docker, Xcode, and stale project dependencies."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Chris Bennett" }]
+keywords = ["macos", "disk-space", "cache", "cleanup"]
 requires-python = ">=3.12"
 dependencies = []
 classifiers = [
@@ -11,6 +15,10 @@ classifiers = [
     "Programming Language :: Python :: 3",
     "Topic :: System :: Systems Administration",
 ]
+
+[project.urls]
+Homepage = "https://github.com/oev-chrisbennett/mac-sweep"
+Issues = "https://github.com/oev-chrisbennett/mac-sweep/issues"
 
 [project.scripts]
 sweep = "mac_sweep.cli:run"
