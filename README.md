@@ -1,15 +1,15 @@
-# mac-sweep
+# sweep-mac
 
 Reclaim disk space on macOS. Finds the big, regenerable things (package caches, Docker build
 cache, Xcode artifacts, large app caches, and `node_modules`/`.venv`/`target`/`.terraform` in
 projects you haven't touched lately), shows what each would free, and clears what you pick.
 
 ```bash
-uvx --from mac-sweep sweep            # scan: what's reclaimable
-uvx --from mac-sweep sweep clean      # pick interactively
+uvx --from sweep-mac sweep            # scan: what's reclaimable
+uvx --from sweep-mac sweep clean      # pick interactively
 ```
 
-Or install it: `uv tool install mac-sweep` / `pipx install mac-sweep`, then run `sweep`.
+Or install it: `uv tool install sweep-mac` / `pipx install sweep-mac`, then run `sweep`.
 
 ## Usage
 
